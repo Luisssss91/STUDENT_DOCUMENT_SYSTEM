@@ -1,0 +1,60 @@
+[2026-01-13 21:00:47] To: admin@school.edu
+Subject: Password Reset Request - Student Document System
+Message: 
+            Dear System Administrator,
+            
+            You have requested to reset your password. Click the link below to reset your password:
+            
+            http://localhost/student-document-system/reset-password.php?token=33275eef596761705e71847188357ead0ceb1b3c431109929c295edcf3a372a5
+            
+            This link will expire in 1 hour.
+            
+            If you didn't request this password reset, please ignore this email.
+            
+            Best regards,
+            Student Document System Team
+        
+
+[2026-01-13 21:02:45] To: francisluis129@gmail.com
+Subject: Welcome to Student Document System
+Message: Dear FRANCIS LUIS PACLIBON,
+
+Your account has been created successfully.
+
+Student ID: UCSCI-2023-17547
+Email: francisluis129@gmail.com
+
+You can now login to request documents.
+
+Thank you!
+
+[2026-01-13 21:04:19] To: francisluis129@gmail.com
+Subject: Password Reset Request - Student Document System
+Message: 
+            Dear FRANCIS LUIS PACLIBON,
+            
+            You have requested to reset your password. Click the link below to reset your password:
+            
+            http://localhost/student-document-system/reset-password.php?token=e26470793d71bb835719ef3fe00ae49bbebdf2f5934a4dd61bfad95564298c3e
+            
+            This link will expire in 1 hour.
+            
+            If you didn't request this password reset, please ignore this email.
+            
+            Best regards,
+            Student Document System Team
+        
+
+[2026-01-13 21:51:17] To: francisluis129@gmail.com
+Subject: Welcome to Student Document System
+Message: Dear FRANCIS LUIS PACLIBON,
+
+Your account has been created successfully.
+
+Student ID: UCSCI-2023-17547
+Email: francisluis129@gmail.com
+
+You can now login to request documents.
+
+Thank you!
+
